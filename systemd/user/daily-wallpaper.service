@@ -1,0 +1,6 @@
+[Unit]
+Description=Set a new daily wallpaper
+
+[Service]
+Type=oneshot
+ExecStart="@SCRIPT_PATH@"

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run the daily wallpaper task
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+Unit=daily-wallpaper.service
+
+[Install]
+WantedBy=timers.target
